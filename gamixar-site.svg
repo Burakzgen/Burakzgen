@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="254" height="66" viewBox="0 0 254 66"><defs><linearGradient id="b"><stop stop-color="#a78bfa" stop-opacity=".14"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient></defs>
+ <g transform="translate(1 1)"><rect width="252" height="64" rx="13" fill="#151b24"/><rect width="252" height="64" rx="13" fill="url(#b)" stroke="#a78bfa" stroke-opacity=".5" stroke-width="1.5"/></g>
+ <g transform="translate(16 16)"><rect width="34" height="34" rx="10" fill="#6942ee"/><path d="M19 7a10 10 0 1 0 7.5 11H19" fill="none" stroke="white" stroke-width="4.5" stroke-linecap="round"/><path d="M26 2l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="#ffda50"/></g>
+ <text x="65" y="41" font-family="Arial,Helvetica,sans-serif" font-weight="bold" fill="#f7f8fa" font-size="22">Gamixar</text>
+ <path d="M216 39l13-13m-13 0h13v13" stroke="#a78bfa" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>

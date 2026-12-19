@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="254" height="66" viewBox="0 0 254 66"><defs><linearGradient id="b"><stop stop-color="#ff8850" stop-opacity=".14"/><stop offset="1" stop-color="#ff8850" stop-opacity="0"/></linearGradient></defs>
+ <g transform="translate(1 1)"><rect width="252" height="64" rx="13" fill="#151b24"/><rect width="252" height="64" rx="13" fill="url(#b)" stroke="#ff8850" stroke-opacity=".5" stroke-width="1.5"/></g>
+ <g transform="translate(20 18) scale(.88)"><g stroke="#ff9059" stroke-width="3" fill="none"><rect x="1" y="5" width="32" height="24" rx="5"/><path d="M3 8l14 11L31 8"/></g></g>
+ <text x="65" y="41" font-family="Arial,Helvetica,sans-serif" font-weight="bold" fill="#f7f8fa" font-size="22">Contact</text>
+ <path d="M216 39l13-13m-13 0h13v13" stroke="#ff8850" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
